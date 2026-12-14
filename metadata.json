@@ -1,0 +1,6 @@
+{
+  "name": "Race Type",
+  "description": "Offline Persian and English retro arcade typing speed game.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
